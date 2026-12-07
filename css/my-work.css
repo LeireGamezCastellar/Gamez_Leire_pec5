@@ -1,7 +1,5 @@
 
-/* ========================================
-   INDEX
-======================================== */
+/*  INDEX */
 
 .works-index {
     position: fixed;
@@ -40,9 +38,7 @@
 }
 
 
-/* ========================================
-   SECTION TITLES
-======================================== */
+/* TÍTULOS DE SECCIONES */
 
 .work-heading {
     position: sticky;
@@ -76,9 +72,7 @@
 }
 
 
-/* ========================================
-   GALLERY
-======================================== */
+/*  GALERÍA DE IMÁGENES */
 
 .work-gallery {
     display: grid;
@@ -115,32 +109,30 @@
 }
 
 
-/* ========================================
-   VIDEOMAPPING
-======================================== */
+/*  VIDEOMAPPING */
 
-/* Image 1 — vertical */
+/* Imagen 1 — vertical */
 
 #videomapping .work-image:nth-child(1) {
     grid-column: 1 / 5;
     grid-row: 1 / 7;
 }
 
-/* Image 2 — horizontal */
+/* Imagen 2 — horizontal */
 
 #videomapping .work-image:nth-child(2) {
     grid-column: 7 / 13;
     grid-row: 2 / 6;
 }
 
-/* Image 3 — horizontal */
+/* Imagen 3 — horizontal */
 
 #videomapping .work-image:nth-child(3) {
     grid-column: 5 / 11;
     grid-row: 8 / 12;
 }
 
-/* Image 4 — vertical */
+/* Imagen 4 — vertical */
 
 #videomapping .work-image:nth-child(4) {
     grid-column: 2 / 6;
@@ -148,46 +140,44 @@
 }
 
 
-/* ========================================
-   DESIGN
-======================================== */
+/*  DESIGN */
 
-/* Image 01 — vertical */
+/* Imagen 01 — vertical */
 
 #design .work-image:nth-child(1) {
     grid-column: 2 / 6;
     grid-row: 1 / 7;
 }
 
-/* Image 02 — horizontal */
+/* Imagen 02 — horizontal */
 
 #design .work-image:nth-child(2) {
     grid-column: 8 / 13;
     grid-row: 2 / 6;
 }
 
-/* Image 03 — vertical */
+/* Imagen 03 — vertical */
 
 #design .work-image:nth-child(3) {
     grid-column: 1 / 4;
     grid-row: 8 / 14;
 }
 
-/* Image 04 — horizontal */
+/* Imagen 04 — horizontal */
 
 #design .work-image:nth-child(4) {
     grid-column: 6 / 12;
     grid-row: 9 / 13;
 }
 
-/* Image 05 — vertical */
+/* Imagen 05 — vertical */
 
 #design .work-image:nth-child(5) {
     grid-column: 4 / 8;
     grid-row: 15 / 21;
 }
 
-/* Image 06 — horizontal */
+/* Imagen 06 — horizontal */
 
 #design .work-image:nth-child(6) {
     grid-column: 9 / 13;
@@ -195,46 +185,44 @@
 }
 
 
-/* ========================================
-   ANIMATION
-======================================== */
+/*  ANIMATION */
 
-/* Image 01 — horizontal */
+/* Imagen 01 — horizontal */
 
 #animation .work-image:nth-child(1) {
     grid-column: 1 / 7;
     grid-row: 1 / 5;
 }
 
-/* Image 02 — vertical */
+/* Imagen 02 — vertical */
 
 #animation .work-image:nth-child(2) {
     grid-column: 9 / 13;
     grid-row: 2 / 8;
 }
 
-/* Image 03 — vertical */
+/* Imagen 03 — vertical */
 
 #animation .work-image:nth-child(3) {
     grid-column: 3 / 6;
     grid-row: 7 / 13;
 }
 
-/* Image 04 — horizontal */
+/* Imagen 04 — horizontal */
 
 #animation .work-image:nth-child(4) {
     grid-column: 7 / 13;
     grid-row: 10 / 14;
 }
 
-/* Image 05 — horizontal */
+/* Imagen 05 — horizontal */
 
 #animation .work-image:nth-child(5) {
     grid-column: 1 / 6;
     grid-row: 15 / 19;
 }
 
-/* Image 06 — vertical */
+/* Imagen 06 — vertical */
 
 #animation .work-image:nth-child(6) {
     grid-column: 8 / 12;
@@ -242,9 +230,7 @@
 }
 
 
-/* ========================================
-   IMAGE CAPTION — HOVER
-======================================== */
+/*  HOVER - SALEN LOS TÍTULOS SOBRE LAS IMÁGENES*/
 
 .image-caption {
     position: absolute;
@@ -278,22 +264,16 @@
     font-weight: 400;
 }
 
-/* Show caption when hovering over the image */
-
 .work-image:hover .image-caption {
     opacity: 1;
 }
-
-/* Slight image zoom on hover */
 
 .work-image:hover img {
     transform: scale(1.03);
 }
 
 
-/* ========================================
-   RESPONSIVE
-======================================== */
+/* COSAS DEL RESPONSIVE */
 
 @media (max-width: 700px) {
 
@@ -336,7 +316,7 @@
     }
 
 
-    /* SECTIONS */
+    /* SECCIONES */
 
     .work-section {
         min-height: auto;
@@ -357,7 +337,7 @@
     }
 
 
-    /* GALLERY */
+    /* GALERÍA */
 
     .work-gallery {
         display: grid;
@@ -388,7 +368,7 @@
     }
 
 
-    /* IMAGES */
+    /* IMÁGENES */
 
     .work-image img {
         display: block;
@@ -416,7 +396,7 @@
     }
 
 
-    /* PROJECT TITLES */
+    /* TÍTULOS */
 
     .image-caption {
         position: static;

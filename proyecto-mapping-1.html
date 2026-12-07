@@ -10,29 +10,100 @@
 
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/proyect.css">
+    <script src="js/main.js" defer></script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
+<!-- IMAGE AND VIDEO LIGHTBOX -->
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+
+    <!-- CLOSE -->
+    <button
+        class="lightbox-close"
+        id="lightbox-close"
+        aria-label="Close gallery">
+        ×
+    </button>
+
+    <!-- PREVIOUS -->
+    <button
+        class="lightbox-arrow lightbox-prev"
+        id="lightbox-prev"
+        aria-label="Previous item">
+        ←
+    </button>
+
+    <!-- MEDIA -->
+    <div class="lightbox-content">
+
+        <img
+            id="lightbox-image"
+            src=""
+            alt=""
+        >
+
+        <video
+            id="lightbox-video"
+            controls
+            playsinline
+            preload="metadata">
+        </video>
+
+        <div class="lightbox-counter" id="lightbox-counter">
+            1 / 6
+        </div>
+
+    </div>
+
+    <!-- NEXT -->
+    <button
+        class="lightbox-arrow lightbox-next"
+        id="lightbox-next"
+        aria-label="Next item">
+        →
+    </button>
+
+</div>
 
 <body id="top">
 
-    <!-- HEADER -->
+<!-- HEADER -->
 
-    <header class="header">
-        <a href="index.html" class="logo-container">
-            <div class="logo-animation"></div>
-        </a>
+<header class="header">
 
-        <nav class="navigation">
-            <a href="index.html#proyectos">My work</a>
-            <a href="index.html#perfil">Profile</a>
-            <a href="index.html#contacto">Contact me!</a>
-        </nav>
-    </header>
+    <!-- LOGO -->
+    <a href="index.html" class="logo-container">
+        <div class="logo-animation"></div>
+    </a>
 
+    <!-- BOTÓN HAMBURGUESA -->
+    <button
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="main-navigation"
+        type="button"
+    >
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <!-- NAVEGACIÓN -->
+    <nav class="navigation" id="main-navigation">
+
+        <a href="index.html#proyectos">My work</a>
+        <a href="index.html#perfil">Profile</a>
+        <a href="index.html#contacto">Contact me!</a>
+
+    </nav>
+
+</header>
 
     <!-- PROJECT INDEX -->
 
@@ -323,7 +394,7 @@
 
     <!-- NEXT PROJECT -->
 
-    <a href="next-project.html" class="next-project">
+    <a href="#" class="next-project" id="random-project">
 
         <div class="next-project-label">
             <span>NEXT PROJECT</span>

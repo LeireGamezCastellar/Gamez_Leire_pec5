@@ -27,7 +27,7 @@
 }
 
 
-/* TITLE */
+/* TÍTULO */
 
 .name {
     font-size: clamp(50px, 15vw, 200px);
@@ -42,7 +42,7 @@
 }
 
 
-/* IMAGE BOXES */
+/* IMÁGENES */
 
 .image-box {
     position: relative;
@@ -59,7 +59,7 @@
 }
 
 
-/* principal image*/
+/* imagen principal*/
 
 .hero-image {
     height: 75vh;
@@ -71,7 +71,7 @@
 }
 
 
-/* Context and process images */
+/* contexto e imágenes del proceso */
 
 .context-image,
 .process-image {
@@ -89,7 +89,7 @@
 }
 
 
-/* SECTION LAYOUT*/
+/* LAYOUT */
 
 .project-overview,
 .project-context,
@@ -111,7 +111,7 @@
 }
 
 
-/* Section labels */
+/* Nombres de las secciones */
 
 .section-label {
     display: flex;
@@ -150,7 +150,7 @@
 }
 
 
-/* Project information */
+/* información del proyecto */
 
 .project-meta,
 .credits-content {
@@ -178,7 +178,7 @@
 }
 
 
-/* CONTEXT */
+/*  CONTEXTO */
 
 .project-context {
     padding: 0 var(--side-padding) 180px;
@@ -210,7 +210,7 @@
 }
 
 
-/*  PROCESS */
+/*  PROCESO */
 
 .project-process {
     padding: 0 var(--side-padding) 180px;
@@ -284,7 +284,7 @@
 }
 
 
-/* Final video */
+/*  video final */
 
 .outcome-image {
     display: flex;
@@ -299,7 +299,7 @@
 }
 
 
-/* Outcome caption */
+/* Outcome subtítulo */
 
 .outcome-caption {
     display: flex;
@@ -323,7 +323,7 @@
 }
 
 
-/* CREDITS*/
+/* CREDITOS*/
 
 .project-credits {
     padding: 80px var(--side-padding) 150px;
@@ -368,7 +368,7 @@
 }
 
 
-/* Responsive things */
+/* Cosas del responsive */
 
 
 
@@ -389,7 +389,7 @@
         padding-bottom: 20px;
     }
 
-    /* Project index */
+    /* Indice */
 
     .project-index {
         gap: 14px;
@@ -399,7 +399,7 @@
         font-size: 9px;
     }
 
-    /* Project images */
+    /* Imágenes del proyecto */
 
     .hero-placeholder {
         height: 55vh;
@@ -443,7 +443,7 @@
         margin-top: 30px;
     }
 
-    /* Context */
+    /* contexto */
 
     .project-context {
         grid-template-columns: 20% 1fr;
@@ -458,7 +458,7 @@
         font-size: clamp(24px, 6vw, 50px);
     }
 
-    /* Process */
+    /* proceso */
 
     .project-process {
         padding: 55px var(--side-padding);
@@ -491,7 +491,7 @@
         gap: 10px;
     }
 
-    /* Credits */
+    /* creditos */
 
     .project-credits {
         grid-template-columns: 20% 1fr;
@@ -511,4 +511,171 @@
     .next-project h2 {
         font-size: clamp(60px, 16vw, 120px);
     }
+}
+
+
+
+
+
+/*  LIGHTBOX */
+
+.lightbox {
+    position: fixed;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.96);
+
+    display: none;
+    align-items: center;
+    justify-content: center;
+
+    padding: 40px;
+
+    z-index: 99990;
+}
+
+.lightbox.active {
+    display: flex;
+}
+
+
+/* contenedor*/
+
+.lightbox-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    width: 85%;
+    height: 85%;
+}
+
+
+/* imagen y video */
+
+.lightbox-content img,
+.lightbox-content video {
+    display: none;
+
+    max-width: 100%;
+    max-height: 78vh;
+
+    width: auto;
+    height: auto;
+
+    object-fit: contain;
+}
+
+.lightbox-content img.active,
+.lightbox-content video.active {
+    display: block;
+}
+
+
+/* numeración */
+
+.lightbox-counter {
+    color: white;
+
+    font-size: 11px;
+    letter-spacing: 2px;
+
+    margin-top: 20px;
+}
+
+
+/* botones */
+
+.lightbox-close,
+.lightbox-arrow {
+    position: absolute;
+
+    border: none;
+    background: transparent;
+
+    color: white;
+    font-family: inherit;
+
+    cursor: pointer;
+
+    transition: opacity 0.2s ease;
+}
+
+.lightbox-close:hover,
+.lightbox-arrow:hover {
+    opacity: 0.5;
+}
+
+
+/*cerrar */
+
+.lightbox-close {
+    top: 20px;
+    right: 35px;
+
+    font-size: 40px;
+}
+
+
+/* flechas */
+
+.lightbox-arrow {
+    top: 50%;
+    transform: translateY(-50%);
+
+    font-size: 35px;
+}
+
+.lightbox-prev {
+    left: 35px;
+}
+
+.lightbox-next {
+    right: 35px;
+}
+
+
+/* clicable */
+
+.image-box img,
+.image-box video {
+    cursor: zoom-in;
+}
+
+
+/* responsive */
+
+@media (max-width: 700px) {
+
+    .lightbox {
+        padding: 15px;
+    }
+
+    .lightbox-content {
+        width: 85%;
+    }
+
+    .lightbox-content img,
+    .lightbox-content video {
+        max-width: 100%;
+        max-height: 70vh;
+    }
+
+    .lightbox-close {
+        top: 15px;
+        right: 20px;
+    }
+
+    .lightbox-prev {
+        left: 5px;
+    }
+
+    .lightbox-next {
+        right: 5px;
+    }
+
 }

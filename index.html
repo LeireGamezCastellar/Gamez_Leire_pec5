@@ -6,23 +6,45 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Leire Gámez — Portfolio</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
 </head>
 
 <body>
-    <!--HEADER-->
+ 
+<!-- HEADER -->
 
 <header class="header">
+
+    <!-- LOGO -->
     <a href="index.html" class="logo-container">
-        <div class="logo-animation">
-        </div>
+        <div class="logo-animation"></div>
     </a>
 
-    <nav class="navigation">
-        <a href="#proyectos">My work</a>
-        <a href="#perfil">Profile</a>
-        <a href="#contacto">Contact me!</a>
+    <!-- BOTÓN HAMBURGUESA -->
+    <button
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="main-navigation"
+        type="button"
+    >
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <!-- NAVEGACIÓN -->
+    <nav class="navigation" id="main-navigation">
+
+        <a href="index.html#proyectos">My work</a>
+        <a href="index.html#perfil">Profile</a>
+        <a href="index.html#contacto">Contact me!</a>
+
     </nav>
+
 </header>
+
 
 <!-- PANTALLA PRINCIPAL -->
 <main>

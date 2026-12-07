@@ -132,7 +132,6 @@ img {
 .second-row {
     justify-content: flex-end;
     margin-top: 25px;
-    padding-bottom: 60px;
 }
 
 .name {
@@ -572,13 +571,8 @@ img {
         padding: 13px 4%;
     }
 
-    .navigation {
-        margin-left: 18px;
-    }
 
-    .navigation a {
-        font-size: 7px;
-    }
+
 
     .hero {
         min-height: auto;
@@ -706,4 +700,177 @@ img {
         animation-duration: 0.01ms !important;
         scroll-behavior: auto !important;
     }
+}
+
+/*JAVA SCRIPT*/
+
+   /*  MENÚ HAMBURGUESA */
+
+@media (max-width: 700px) {
+
+    /* header */
+    .header {
+        height: 60px;
+        padding: 13px 4%;
+        justify-content: space-between;
+    }
+
+    /*  botón */
+    .menu-toggle {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-end;
+        gap: 5px;
+
+        width: 35px;
+        height: 35px;
+
+        border: none;
+        background: transparent;
+        cursor: pointer;
+
+        z-index: 1002;
+    }
+
+    .menu-toggle span {
+        display: block;
+        width: 25px;
+        height: 2px;
+
+        background: var(--blue);
+
+        transition:
+            transform 0.3s ease,
+            opacity 0.3s ease,
+            width 0.3s ease;
+    }
+
+.menu-toggle span {
+    display: block;
+    width: 25px;
+    height: 2px;
+    background: var(--blue);
+}
+
+    /* animación x*/
+    .header.menu-open .menu-toggle span:first-child {
+        transform: translateY(7px) rotate(45deg);
+    }
+
+    .header.menu-open .menu-toggle span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .header.menu-open .menu-toggle span:last-child {
+        transform: translateY(-7px) rotate(-45deg);
+        width: 25px;
+    }
+
+    /* menú desplegable */
+    .navigation {
+        display: none;
+
+        position: absolute;
+        top: 60px;
+        left: 0;
+
+        width: 100%;
+        margin: 0;
+        padding: 30px 4% 35px;
+
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 25px;
+
+        background: var(--white);
+
+        border-bottom: 1px solid rgba(7, 59, 255, 0.2);
+
+        z-index: 1001;
+    }
+
+    /* mostrar menú */
+    .header.menu-open .navigation {
+        display: flex;
+    }
+
+    .navigation a {
+        font-size: 14px;
+        font-weight: 600;
+        letter-spacing: 1px;
+    }
+
+}
+
+/* ocultar botón en el ordenador */
+@media (min-width: 701px) {
+
+    .menu-toggle {
+        display: none;
+    }
+
+}
+
+
+/* CURSOR PERSONALIZADO */
+
+/* Círculo azul */
+
+.custom-cursor {
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 30px;
+    height: 30px;
+
+    background-color: #f8c400;
+
+    border-radius: 50%;
+
+    pointer-events: none;
+
+    z-index: 99999;
+
+    transform: translate(-50%, -50%);
+
+    /* Modo de fusión */
+    mix-blend-mode: difference;
+
+    /* Transiciones */
+    transition:
+        width 0.25s ease,
+        height 0.25s ease,
+        opacity 0.2s ease;
+
+    opacity: 0;
+}
+
+
+/* Mostrar el cursor */
+
+.custom-cursor.cursor-visible {
+    opacity: 1;
+}
+
+
+/* Cuando pasa sobre enlaces o botones */
+
+.custom-cursor.cursor-hover {
+    width: 55px;
+    height: 55px;
+}
+
+
+/* Ocultar el cursor original del ordenador */
+
+@media (hover: hover) and (pointer: fine) {
+
+    body.custom-cursor-active,
+    body.custom-cursor-active * {
+        cursor: none !important;
+    }
+
 }
